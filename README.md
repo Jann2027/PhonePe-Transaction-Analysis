@@ -32,7 +32,7 @@ The main goal is to provide a clear, interactive dashboard for stakeholders to u
 
 ### 📂 View the Full 5-Page Report
 * **[📊 Download Full 5-Page Dashboard (PDF)](phonepe_dashboard.pdf)**
-* **[📂 Download Power BI Project File (.pbix)](phonepe_dashboard.pbix)**
+
 
 ---
 
